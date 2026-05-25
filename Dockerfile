@@ -6,6 +6,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY lesblesdlamer_v3.html styles.css script.js main.py ./
+COPY images/ ./images/
 
 EXPOSE 8000
 
